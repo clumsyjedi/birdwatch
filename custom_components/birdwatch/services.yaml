@@ -1,0 +1,22 @@
+annotate:
+  name: Annotate image
+  description: Draw labelled bounding boxes for bird detections onto an image.
+  fields:
+    source:
+      name: Source
+      description: Path of the image to annotate.
+      required: true
+      selector:
+        text:
+    output:
+      name: Output
+      description: Path to write the annotated image to (under /media/birdwatch or /config/www/birdwatch).
+      required: true
+      selector:
+        text:
+    detections:
+      name: Detections
+      description: "List of detections: species, confidence, box [x1, y1, x2, y2] normalized."
+      required: true
+      selector:
+        object:
